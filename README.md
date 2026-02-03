@@ -1,1 +1,1 @@
-# Rapid
+Agent should create programming langauge which is copiled and compilator is coded with rust you should decide structure of langauge and it shuld be easy begginers friendly but very powerull with garbage collector.
